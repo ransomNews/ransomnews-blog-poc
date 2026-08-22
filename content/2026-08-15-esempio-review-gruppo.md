@@ -9,8 +9,7 @@ description: "Pagina dimostrativa: il formato di una review di gruppo. Anche qui
 
 ## Profilo di esempio
 
-Un secondo documento serve a far vedere che l'indice si ordina da solo per
-data, dal più recente al più vecchio, senza che nessuno lo tocchi.
+Testo cambiato semplicemente editando il file nella cartella /content tramite l'editor integrato di GitHub. Il commit e la GH Action fanno sì che il cambiamento venga pubblicato immediatamente e la pagina si aggiorna da sola.
 
 ## Struttura tipo
 
