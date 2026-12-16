@@ -15,3 +15,7 @@ può rompere e non va difeso.
 
 In produzione cambierebbe solo l'ultimo passo: invece di GitHub Pages, la
 Action caricherebbe le pagine su ransomnews.online accanto al resto del sito.
+
+## Licenza
+
+Articoli e contenuti del repo: [CC BY 4.0](LICENSE.md). Liberi di condividere e riutilizzare, anche per uso commerciale, citando ransomNews.
