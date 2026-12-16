@@ -1,5 +1,5 @@
 ---
-title: "Dal San Raffaele ai referti di Savona, perché contano i dati sanitari"
+title: "Dal San Raffaele ai referti di Savona, perché contano i dati sanitari?"
 date: "2026-12-16"
 description: "La rivendicazione di Anubis apre una panoramica dei casi italiani del 2026 e dei rischi per i pazienti quando i dati clinici vengono esposti o diventano indisponibili."
 ---
