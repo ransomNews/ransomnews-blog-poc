@@ -15,5 +15,3 @@ può rompere e non va difeso.
 
 In produzione cambierebbe solo l'ultimo passo: invece di GitHub Pages, la
 Action caricherebbe le pagine su ransomnews.online accanto al resto del sito.
-
-Contenuti dimostrativi: nessun dato reale.
