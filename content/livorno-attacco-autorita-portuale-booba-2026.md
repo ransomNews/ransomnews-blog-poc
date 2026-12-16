@@ -1,7 +1,7 @@
 ---
 title: "Livorno, l'attacco all'Autorità di Sistema Portuale del Mar Tirreno Settentrionale e la pista Booba"
 date: "2026-12-16"
-description: "Cronologia e impatto dell'attacco del 22 novembre 2026, il precedente Medusa del 2024 e il confronto con Salvamento Marítimo. Fatti verificati e attribuzioni ancora aperte."
+description: "Cronologia e impatto dell'attacco del 22 novembre 2026, il precedente Medusa del 2024 e il confronto con Salvamento Marítimo."
 ---
 
 > **Stato delle informazioni: 16 dicembre 2026.** L'incidente informatico è documentato, ma alcune attribuzioni si basano su ricostruzioni giornalistiche. Le rivendicazioni criminali non equivalgono a una conferma indipendente dell'autore o delle modalità dell'attacco.
